@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+videos/
+.env
+.venv
+tiktok_bot/accounts/accounts.json

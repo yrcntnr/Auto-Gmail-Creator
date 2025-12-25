@@ -1,0 +1,27 @@
+# TikTok Bot Configuration
+
+# Account settings
+max_uploads_per_account_day: 5
+upload_delay_range_minutes: [30, 120]
+
+# Browser settings
+headless: false
+user_agent_rotate: true
+
+# Proxy settings
+use_proxies: true
+proxy_rotation_minutes: 60
+
+# Caption settings
+spin_captions: true
+
+# Scheduler settings
+start_time: "08:00"
+end_time: "22:00"
+timezone: "UTC"
+
+# Anti-ban settings
+min_delay_seconds: 2
+max_delay_seconds: 10
+mouse_movements: true
+typing_variance: true
