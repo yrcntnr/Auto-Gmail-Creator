@@ -1,0 +1,5 @@
+# Add caption templates here
+# Use {hashtag} for random hashtag, {emoji} for random emoji
+Did you know this? {emoji} {hashtag}
+Check this out! {emoji} {hashtag}
+Amazing trick! {emoji} {hashtag}

@@ -1,0 +1,8 @@
+[
+  {
+    "username": "user1",
+    "password": "password1",
+    "proxy": "http://user:pass@ip:port",
+    "cookies": null
+  }
+]
