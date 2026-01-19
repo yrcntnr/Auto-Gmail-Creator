@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Yharcan Keyboard</string>
+    <string name="settings_name">Yharcan Settings</string>
+
+    <!-- T9 Keys -->
+    <string name="key_1">.,?!</string>
+    <string name="key_2">abcç</string>
+    <string name="key_3">def</string>
+    <string name="key_4">ghiğ</string>
+    <string name="key_5">jkl</string>
+    <string name="key_6">mnoö</string>
+    <string name="key_7">pqrsş</string>
+    <string name="key_8">tuvü</string>
+    <string name="key_9">wxyz</string>
+    <string name="key_0">_</string>
+
+    <string name="mode_t9">T9</string>
+    <string name="mode_abc">ABC</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Yharcan Keyboard Settings</string>
+    <string name="pref_premium">Premium Status</string>
+    <string name="pref_account">Account</string>
+    <string name="btn_login">Login</string>
+    <string name="btn_upgrade">Upgrade to Premium</string>
+    <string name="trial_active">Trial Active</string>
+    <string name="trial_expired">Trial Expired</string>
+    <string name="premium_active">Premium Active</string>
+</resources>

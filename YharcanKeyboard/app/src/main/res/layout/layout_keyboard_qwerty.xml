@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/keyboard_qwerty"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/keyboard_bg"
+    android:orientation="vertical"
+    android:paddingBottom="4dp">
+
+    <!-- Prediction Bar -->
+    <include layout="@layout/layout_prediction_bar" />
+
+    <!-- Row 1 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal">
+        <Button style="@style/T9Key" android:tag="q" android:text="q" />
+        <Button style="@style/T9Key" android:tag="w" android:text="w" />
+        <Button style="@style/T9Key" android:tag="e" android:text="e" />
+        <Button style="@style/T9Key" android:tag="r" android:text="r" />
+        <Button style="@style/T9Key" android:tag="t" android:text="t" />
+        <Button style="@style/T9Key" android:tag="y" android:text="y" />
+        <Button style="@style/T9Key" android:tag="u" android:text="u" />
+        <Button style="@style/T9Key" android:tag="ı" android:text="ı" />
+        <Button style="@style/T9Key" android:tag="o" android:text="o" />
+        <Button style="@style/T9Key" android:tag="p" android:text="p" />
+        <Button style="@style/T9Key" android:tag="ğ" android:text="ğ" />
+        <Button style="@style/T9Key" android:tag="ü" android:text="ü" />
+    </LinearLayout>
+
+    <!-- Row 2 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp">
+        <Button style="@style/T9Key" android:tag="a" android:text="a" />
+        <Button style="@style/T9Key" android:tag="s" android:text="s" />
+        <Button style="@style/T9Key" android:tag="d" android:text="d" />
+        <Button style="@style/T9Key" android:tag="f" android:text="f" />
+        <Button style="@style/T9Key" android:tag="g" android:text="g" />
+        <Button style="@style/T9Key" android:tag="h" android:text="h" />
+        <Button style="@style/T9Key" android:tag="j" android:text="j" />
+        <Button style="@style/T9Key" android:tag="k" android:text="k" />
+        <Button style="@style/T9Key" android:tag="l" android:text="l" />
+        <Button style="@style/T9Key" android:tag="ş" android:text="ş" />
+        <Button style="@style/T9Key" android:tag="i" android:text="i" />
+    </LinearLayout>
+
+    <!-- Row 3 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp">
+
+        <ImageButton style="@style/T9Key" android:tag="shift" android:src="@android:drawable/ic_input_get" />
+        <Button style="@style/T9Key" android:tag="z" android:text="z" />
+        <Button style="@style/T9Key" android:tag="x" android:text="x" />
+        <Button style="@style/T9Key" android:tag="c" android:text="c" />
+        <Button style="@style/T9Key" android:tag="v" android:text="v" />
+        <Button style="@style/T9Key" android:tag="b" android:text="b" />
+        <Button style="@style/T9Key" android:tag="n" android:text="n" />
+        <Button style="@style/T9Key" android:tag="m" android:text="m" />
+        <Button style="@style/T9Key" android:tag="ö" android:text="ö" />
+        <Button style="@style/T9Key" android:tag="ç" android:text="ç" />
+        <ImageButton style="@style/T9Key" android:tag="backspace" android:src="@android:drawable/ic_input_delete" />
+    </LinearLayout>
+
+    <!-- Row 4 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal">
+        <Button style="@style/T9Key" android:tag="mode" android:text="T9" />
+        <Button style="@style/T9Key" android:tag="space" android:text="Space" android:layout_weight="4" />
+        <Button style="@style/T9Key" android:tag="enter" android:text="Enter" />
+    </LinearLayout>
+
+</LinearLayout>
